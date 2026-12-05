@@ -1,0 +1,3 @@
+interface:
+  display_name: "Scrapers MIT en GitHub"
+  short_description: "Evalúa scrapers MIT antes de reutilizarlos"
